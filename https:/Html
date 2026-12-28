@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIS Certificate</title>
+  <style>
+    :root {
+      --bg-page: #0f161e;
+      --bg-panel: #18222d;
+      --bg-card: #212e3c;
+      --border-card: #324457;
+      --green-top: #469b47;
+      --green-bottom: #266e2c;
+      --green-accent: #3d9142;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .certificate {
+      width: 100%;
+      max-width: 460px;
+      background: var(--bg-panel);
+      min-height: 100vh;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .header {
+      background: linear-gradient(180deg, var(--green-top) 0%, var(--green-bottom) 100%);
+      padding: 36px 20px 28px;
+      text-align: center;
+    }
+
+    .header .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 8px;
+    }
+
+    .header h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
+    }
+
+    .verified-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(0, 0, 0, 0.14);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+    }
+
+    .plate-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #4ade80;
+      margin-bottom: 6px;
+    }
+
+    .plate-number {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .year-pill {
+      background: var(--green-accent);
+      color: #fff;
+      font-size: 1.35rem;
+      font-weight: 700;
+      padding: 10px 22px;
+      border-radius: 14px;
+      flex-shrink: 0;
+    }
+
+    .fields {
+      padding: 18px 16px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .value {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-main);
+      word-break: break-word;
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+    }
+  </style>
+</head>
+<body>
+  <main class="certificate">
+    <header class="header">
+      <p class="eyebrow">Certificate of Inspection</p>
+      <h1>AIS CERTIFICATE</h1>
+      <div class="verified-badge">
+        <span>&#10003;</span>
+        <span>VERIFIED</span>
+      </div>
+    </header>
+
+    <section class="plate-bar">
+      <div>
+        <span class="label">Plate Number</span>
+        <div class="plate-number">OR-01-32522</div>
+      </div>
+      <div class="year-pill">2018</div>
+    </section>
+
+    <section class="fields">
+      <div class="card">
+        <span class="label">Service Type</span>
+        <div class="value">ታክሲ</div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <span class="label">No of Seats</span>
+          <div class="value">3</div>
+        </div>
+        <div class="card">
+          <span class="label">Load Value</span>
+          <div class="value">&ndash;</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="label">Chassis Number</span>
+        <div class="value mono">MD2A25BZ8FWF27155</div>
+      </div>
+
+      <div class="card">
+        <span class="label">Certificate No</span>
+        <div class="value mono">AIS-22-22-008000006178</div>
+      </div>
+
+      <div class="card">
+        <span class="label">Emission Status</span>
+        <div class="value">&ndash;</div>
+      </div>
+
+      <div class="card">
+        <span class="label">Service Zone Name</span>
+        <div class="value">Adaamaa</div>
+      </div>
+
+      <div class="card">
+        <span class="label">Inspection Center</span>
+        <div class="value">&ndash;</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
